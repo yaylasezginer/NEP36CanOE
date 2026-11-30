@@ -1,0 +1,10 @@
+xarray
+h5netcdf
+netCDF4
+fsspec
+aiohttp
+requests
+numpy
+matplotlib
+cartopy
+cmocean

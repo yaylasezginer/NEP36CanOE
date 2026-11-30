@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Private build/decision log -- not meant for the public repo (see README.md instead).
+CLAUDE.md
+
+# Generated report maps -- regenerate with `python make_maps.py`, don't commit.
+figures/*.png
+!figures/.gitkeep
+
+# Never commit anything that looks like a downloaded copy of the source data.
+*.nc
