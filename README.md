@@ -22,8 +22,17 @@ mask flags as not fully trustworthy (see "The cautionary mask" below).
 
 By default, each map is a **surface, annual-mean** field (the shallowest
 model level, averaged over all 12 climatological months in the source
-file). Override with `make_maps.py --depth-index` / `--months`, or generate
-a **seafloor** batch instead with `--depth-mode bottom` — see Usage below.
+file). Override with `make_maps.py --depth-index` / `--months` — see
+Usage below.
+
+**A second, seafloor-conditions batch** is also included: the same 15
+maps (temperature/pH/dissolved oxygen × historical/RCP4.5/RCP8.5/2
+anomalies), but at each grid column's own deepest valid model level
+instead of the surface — generated with `make_maps.py --depth-mode
+bottom`. NEP36-CanOE's bathymetry varies a lot across the domain (shallow
+shelf near the coast, >400 m at the shelf break), so "seafloor" isn't a
+single fixed depth level the way "surface" is — see "Usage" below for
+this mode's (significantly higher) cost.
 
 ## The model
 
